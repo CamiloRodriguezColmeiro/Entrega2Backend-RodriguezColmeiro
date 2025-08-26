@@ -1,0 +1,101 @@
+[
+  {
+    "id": "f84ddef8-50a0-424b-919c-8aae181a6274",
+    "title": "Hamburguesa BaconCheese",
+    "stock": 2,
+    "price": 5000,
+    "description": "Hamburguesa con Bacon y Cheddar, Papas incluidas.",
+    "category": "Hamburguesas",
+    "code": "HB001",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "id": "f84ddef8-50a0-424b-919c-8aae181a6274",
+    "title": "Hamburguesa Completa",
+    "stock": 20,
+    "price": 2500,
+    "description": "Hamburguesa con carne, queso, jamón, lechuga, tomate y huevo, Papas incluidas.",
+    "category": "Hamburguesas",
+    "code": "HB002",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "id": "a9c1f0b4-12d4-45e6-bb71-d4d5c21a5e33",
+    "title": "Hamburguesa con Queso",
+    "stock": 25,
+    "price": 2000,
+    "description": "Hamburguesa de carne con doble queso cheddar, Papas incluidas.",
+    "category": "Hamburguesas",
+    "code": "HB003",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "id": "b2d3e7a9-4e8c-4b7d-8a6a-9f3e8db1c922",
+    "title": "Gaseosa de Naranja",
+    "stock": 30,
+    "price": 800,
+    "description": "Bebida gaseosa sabor naranja 500ml.",
+    "category": "Bebidas",
+    "code": "BD001",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "id": "c5f6d8e3-9b4f-49f1-918f-0b7c3c62d8aa",
+    "title": "Gaseosa de Cola",
+    "stock": 30,
+    "price": 800,
+    "description": "Bebida gaseosa sabor cola 500ml.",
+    "category": "Bebidas",
+    "code": "BD002",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "id": "d7a9b0f2-6e3c-42d7-b4c1-0f8a29e9c774",
+    "title": "Agua",
+    "stock": 40,
+    "price": 600,
+    "description": "Agua mineral natural 500ml.",
+    "category": "Bebidas",
+    "code": "BD003",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "id": "e2b1f4c7-7d5a-4d1c-942e-3f9c8a1e9d33",
+    "title": "Papas Fritas",
+    "stock": 20,
+    "price": 1500,
+    "description": "Papas fritas clasicas crocantes.",
+    "category": "Acompañamientos",
+    "code": "PF001",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "id": "f1c2d5e8-3a7b-41f6-93b4-2e7a8c9d7f22",
+    "title": "Papas Fritas con Salsa BBQ",
+    "stock": 15,
+    "price": 1800,
+    "description": "Papas fritas bañadas con salsa BBQ casera.",
+    "category": "Acompañamientos",
+    "code": "PF002",
+    "thumbnail": "[]",
+    "status": true
+  },
+  {
+    "title": "Papas fritas con Cheddar",
+    "description": "Papas fritas cubiertas con salsa cheddar cremosa.",
+    "code": "PF003",
+    "price": 1900,
+    "stock": 15,
+    "status": true,
+    "category": "Acompañamientos",
+    "thumbnails": [],
+    "id": "7faadbb5-9174-45c7-87d6-5de785b07707"
+  }
+]
